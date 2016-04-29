@@ -11,6 +11,7 @@ SPACE -> Disparo
 
 
 ###EN QUÉ CONSISTE EL JUEGO:
----COMPLETAR----
+
+Un mago logra sobrevivir a la apocalipsis zombie , pero ahora debe derrotar unas cuantos enemigos para lograr pasar lugares que le permitiran salvarse, en su paso se aprovecha de los ancianos para recuperar salud y asi lograr sus objetivos
 
 
